@@ -1,5 +1,5 @@
 + [[Home]]
-+ [[Main|/blob/master/Docs/Main]]
++ [[Main|../blob/master/Docs/Main]]
 + [[API]]
   + [[CoolFunc]]
 + [[Research]]
