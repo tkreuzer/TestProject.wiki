@@ -1,4 +1,4 @@
-+ Home
-+ API
-  + CoolFunc
-+ Research
++ [[Home]]
++ [[API]]
+  + [[CoolFunc]]
++ [[Research]]
