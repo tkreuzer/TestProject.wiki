@@ -1,5 +1,5 @@
 + [[Home]]
-+ [[Main|https://github.com/tkreuzer/TestProject/blob/master/Docs/Main.md]]
++ [[Main|/blob/master/Docs/Main]]
 + [[API]]
   + [[CoolFunc]]
 + [[Research]]
